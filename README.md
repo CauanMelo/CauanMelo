@@ -2,9 +2,9 @@
 
 <img alt="Sobre mim" src="assets/about.webp" width="100%">
 
-<a href="https://cauan.dev/"><img alt="Portfólio" src="assets/btn-portfolio.webp" width="44" height="44"></a> 
-<a href="https://cauan.dev/curriculo.pdf"><img alt="Currículo" src="assets/btn-curriculo.webp" width="44" height="44"></a> 
-<a href="https://www.linkedin.com/in/cauan-melo-a050b61a9/"><img alt="LinkedIn" src="assets/btn-linkedin.webp" width="44" height="44"></a> 
+<a href="https://cauan.dev/"><img alt="Portfólio" src="assets/ico-portfolio.webp" width="48" height="48"></a> 
+<a href="https://cauan.dev/curriculo.pdf"><img alt="Currículo" src="assets/ico-curriculo.webp" width="48" height="48"></a> 
+<a href="https://www.linkedin.com/in/cauan-melo-a050b61a9/"><img alt="LinkedIn" src="assets/ico-linkedin.webp" width="48" height="48"></a> 
 
 <img alt="Stack" src="assets/h-stack.webp" width="100%">
 
